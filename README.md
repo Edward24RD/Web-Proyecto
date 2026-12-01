@@ -32,7 +32,6 @@ En la portada, **Crear cuenta** pide nombre, correo y contraseña. Después de r
 
 El registro crea una cuenta con el rol de cliente en `usuarios`. En **Mi ficha**, escribe tu identificación y teléfono y pulsa **Guardar ficha**. La primera vez se crea tu ficha en `clientes`. El nombre y el correo se toman de tu cuenta.
 
-La [documentación de la materia](documentacion/) reúne el análisis del problema, el informe técnico, el diagrama de datos y las capturas.
 
 ## Panel principal
 
