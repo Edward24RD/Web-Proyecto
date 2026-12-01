@@ -1,4 +1,4 @@
-# Soporte Tecnico O Gestion de Servicios Tecnologicos (Trabajo Final Programacion Web).
+# Soporte Tecnico O Gestion de Servicios Tecnologicos (Trabajo Final Programacion Web)
 
 La empresa recibe solicitudes por teléfono, mensajes y visitas. Necesita saber quién pidió ayuda, qué empleado lo atiende y en qué estado está el trabajo.
 
